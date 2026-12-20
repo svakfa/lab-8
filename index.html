@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Анна Смирнова — дизайнер</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/bootstrap.bundle.min.js" defer></script>
+</head>
+<body id="top">
+  <header class="navbar navbar-expand-lg bg-white py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#top"><span>✦</span> Анна Смирнова</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+              aria-controls="menu" aria-expanded="false" aria-label="Меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <nav class="collapse navbar-collapse" id="menu">
+        <div class="navbar-nav ms-auto gap-lg-3">
+          <a class="nav-link" href="#projects">Проекты</a>
+          <a class="nav-link" href="#about">Обо мне</a>
+          <a class="nav-link" href="#reviews">Отзывы</a>
+          <a class="btn btn-primary" href="#contact">Связаться со мной</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero row g-0 align-items-center rounded-4 overflow-hidden">
+      <div class="col-md-7 p-4 p-lg-5">
+        <p class="fw-semibold accent">Графический и UI/UX дизайнер</p>
+        <h1 class="display-4 fw-bold">Анна Смирнова</h1>
+        <p class="lead">Создаю айдентику и цифровые продукты. Начинаю с задач людей, которые будут ими пользоваться.</p>
+        <a class="btn btn-primary me-2 mb-2" href="#projects">Мои проекты</a>
+        <a class="btn btn-outline-primary mb-2" href="#contact">Обсудить задачу</a>
+        <div class="row mt-3">
+          <div class="col"><b>5 лет</b> в дизайне</div>
+          <div class="col"><b>52</b> проекта</div>
+          <div class="col"><b>31</b> клиент</div>
+        </div>
+      </div>
+      <div class="col-md-5 align-self-stretch">
+        <img src="images/woman.jpg" alt="Портрет дизайнера" class="w-100 h-100 object-fit-cover">
+      </div>
+    </section>
+    <section id="projects">
+      <h2>Мои проекты</h2>
+      <div class="d-flex flex-wrap gap-2 mb-4" role="group" aria-label="Категории проектов">
+        <input type="radio" class="btn-check" name="category" id="all" checked>
+        <label class="btn btn-outline-primary rounded-pill" for="all">Все</label>
+        <input type="radio" class="btn-check" name="category" id="brand">
+        <label class="btn btn-outline-primary rounded-pill" for="brand">Брендинг</label>
+        <input type="radio" class="btn-check" name="category" id="web">
+        <label class="btn btn-outline-primary rounded-pill" for="web">Web</label>
+        <input type="radio" class="btn-check" name="category" id="ui">
+        <label class="btn btn-outline-primary rounded-pill" for="ui">Интерфейсы</label>
+        <input type="radio" class="btn-check" name="category" id="print">
+        <label class="btn btn-outline-primary rounded-pill" for="print">Графика</label>
+      </div>
+      <div class="row g-3">
+        <article class="col-12 col-md-6 col-lg-3 brand">
+          <div class="card h-100 border-0 shadow-sm">
+            <img class="card-img-top" src="images/coffee.jpg" alt="Кофейня с ручной кофемолкой и воронкой">
+            <div class="card-body">
+              <span class="badge text-bg-light">Брендинг</span>
+              <h3 class="h5 mt-2">Север</h3>
+              <p>Фирменный стиль кофейни</p>
+              <button class="btn btn-link p-0 stretched-link" data-bs-toggle="modal"
+                      data-bs-target="#case-brand">О проекте →</button>
+            </div>
+          </div>
+        </article>
+        <article class="col-12 col-md-6 col-lg-3 web">
+          <div class="card h-100 border-0 shadow-sm">
+            <img class="card-img-top" src="images/design.jpg" alt="Страница сайта и мобильный макет">
+            <div class="card-body">
+              <span class="badge text-bg-light">Web</span>
+              <h3 class="h5 mt-2">Маршрут</h3>
+              <p>Сайт авторских экскурсий</p>
+              <button class="btn btn-link p-0 stretched-link" data-bs-toggle="modal"
+                      data-bs-target="#case-web">О проекте →</button>
+            </div>
+          </div>
+        </article>
+        <article class="col-12 col-md-6 col-lg-3 ui">
+          <div class="card h-100 border-0 shadow-sm">
+            <img class="card-img-top" src="images/app.jpg" alt="Панель с графиками и показателями">
+            <div class="card-body">
+              <span class="badge text-bg-light">Интерфейсы</span>
+              <h3 class="h5 mt-2">Пульс</h3>
+              <p>Панель аналитики продаж</p>
+              <button class="btn btn-link p-0 stretched-link" data-bs-toggle="modal"
+                      data-bs-target="#case-ui">О проекте →</button>
+            </div>
+          </div>
+        </article>
+        <article class="col-12 col-md-6 col-lg-3 print">
+          <div class="card h-100 border-0 shadow-sm">
+            <img class="card-img-top" src="images/book.jpg" alt="Разворот печатного издания">
+            <div class="card-body">
+              <span class="badge text-bg-light">Графика</span>
+              <h3 class="h5 mt-2">Лист</h3>
+              <p>Каталог выставки иллюстрации</p>
+              <button class="btn btn-link p-0 stretched-link" data-bs-toggle="modal"
+                      data-bs-target="#case-print">О проекте →</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="row g-4" id="about">
+      <div class="col-lg-7">
+        <h2>Обо мне</h2>
+        <div class="row g-3">
+          <div class="col-md-5">
+            <img class="img-fluid rounded-3" src="images/designer.jpg" alt="Рабочий стол с ноутбуком и макетами">
+          </div>
+          <div class="col-md-7">
+            <p>Живу в Йошкар-Оле. Работаю с кафе, музеями и небольшими командами разработчиков. Веду проект от первых эскизов до передачи макета в печать или разработку.</p>
+            <span class="badge text-bg-dark">Figma</span>
+            <span class="badge text-bg-dark">Illustrator</span>
+            <span class="badge text-bg-dark">InDesign</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <h2>Навыки</h2>
+        <p class="mb-1">Дизайн интерфейсов — 95%</p>
+        <div class="progress mb-3" role="progressbar" aria-label="Дизайн интерфейсов" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+          <div class="progress-bar" style="width: 95%"></div>
+        </div>
+        <p class="mb-1">Брендинг — 90%</p>
+        <div class="progress mb-3" role="progressbar" aria-label="Брендинг" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+          <div class="progress-bar" style="width: 90%"></div>
+        </div>
+        <p class="mb-1">Вёрстка изданий — 80%</p>
+        <div class="progress mb-3" role="progressbar" aria-label="Вёрстка изданий" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+          <div class="progress-bar" style="width: 80%"></div>
+        </div>
+      </div>
+    </section>
+    <section id="reviews">
+      <h2>Отзывы клиентов</h2>
+      <div class="carousel carousel-dark slide rounded-4" id="quotes">
+        <div class="carousel-inner text-center">
+          <figure class="carousel-item active">
+            <blockquote>«С новой упаковкой даже в час пик быстро находим нужный сорт кофе».</blockquote>
+            <figcaption>Марина Крылова, кофейня «Север»</figcaption>
+          </figure>
+          <figure class="carousel-item">
+            <blockquote>«Теперь туристы сразу видят точку сбора и реже звонят перед прогулкой».</blockquote>
+            <figcaption>Павел Орлов, гид проекта «Маршрут»</figcaption>
+          </figure>
+        </div>
+        <button class="carousel-control-prev" data-bs-target="#quotes" data-bs-slide="prev" aria-label="Предыдущий отзыв">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" data-bs-target="#quotes" data-bs-slide="next" aria-label="Следующий отзыв">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </section>
+    <section id="contact" class="row g-4">
+      <div class="col-md-4">
+        <h2>Связаться со мной</h2>
+        <a href="mailto:anna@design.example">anna@design.example</a>
+        <p>Йошкар-Ола, Россия</p>
+      </div>
+      <form class="col-md-8" action="mailto:anna@design.example" method="post" enctype="text/plain">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label for="name" class="form-label">Имя</label>
+            <input id="name" name="name" class="form-control" required>
+          </div>
+          <div class="col-md-6">
+            <label for="email" class="form-label">Почта</label>
+            <input id="email" name="email" type="email" class="form-control" required>
+          </div>
+          <div class="col-12">
+            <label for="subject" class="form-label">Тема обращения</label>
+            <select id="subject" name="subject" class="form-select" required>
+              <option value="">Выберите тему</option>
+              <option>Брендинг</option><option>Web</option><option>Интерфейсы</option><option>Графика</option>
+            </select>
+          </div>
+          <div class="col-12">
+            <label for="message" class="form-label">Задача</label>
+            <textarea id="message" name="message" class="form-control" rows="3" required></textarea>
+          </div>
+        </div>
+        <button class="btn btn-primary mt-3">Открыть в почте →</button>
+      </form>
+    </section>
+  </main>
+  <footer class="bg-dark text-white py-4">
+    <div class="container d-flex justify-content-between flex-wrap">
+      <span>© 2026 Анна Смирнова</span>
+      <a href="#top" class="text-white">Наверх ↑</a>
+    </div>
+  </footer>
+  <div class="modal fade" id="case-brand" tabindex="-1" aria-labelledby="title-brand" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="title-brand">Север — фирменный стиль кофейни</h2>
+          <button class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+        </div>
+        <div class="modal-body">
+          <img class="w-100 rounded" src="images/coffee.jpg" alt="Кофейня с ручной кофемолкой и воронкой">
+          <p class="mt-3">Разработала знак по мотивам кофейного зерна. Для упаковки трёх сортов выбрала разные цвета, чтобы бариста мог найти нужный пакет на полке.</p>
+          <span class="badge text-bg-dark">Illustrator</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="case-web" tabindex="-1" aria-labelledby="title-web" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="title-web">Маршрут — сайт авторских экскурсий</h2>
+          <button class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+        </div>
+        <div class="modal-body">
+          <img class="w-100 rounded" src="images/design.jpg" alt="Страница сайта и мобильный макет">
+          <p class="mt-3">Вынесла длительность прогулки, место встречи и ближайшую дату на первый экран. Карточку маршрута адаптировала для телефона.</p>
+          <span class="badge text-bg-dark">Figma</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="case-ui" tabindex="-1" aria-labelledby="title-ui" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="title-ui">Пульс — панель аналитики продаж</h2>
+          <button class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+        </div>
+        <div class="modal-body">
+          <img class="w-100 rounded" src="images/app.jpg" alt="Панель с графиками и показателями">
+          <p class="mt-3">Объединила выручку, количество заказов и средний чек в одной панели. Сравнение с предыдущей неделей помогает увидеть изменения в продажах.</p>
+          <span class="badge text-bg-dark">Figma</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="case-print" tabindex="-1" aria-labelledby="title-print" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="title-print">Лист — каталог выставки иллюстрации</h2>
+          <button class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+        </div>
+        <div class="modal-body">
+          <img class="w-100 rounded" src="images/book.jpg" alt="Разворот печатного издания">
+          <p class="mt-3">Подготовила модульную сетку, обложку и развороты для 24 работ. Подписи вынесла в поля, чтобы освободить место для иллюстраций.</p>
+          <span class="badge text-bg-dark">InDesign</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
