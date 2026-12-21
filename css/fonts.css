@@ -1,0 +1,45 @@
+@font-face {
+  font-family: Roboto;
+  src: url('../fonts/roboto-latin.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Roboto;
+  src: url('../fonts/roboto-cyrillic.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: Caveat;
+  src: url('../fonts/caveat-cyrillic.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: Icons;
+  src: url('../fonts/icons.woff') format('woff');
+}
+.bi {
+  display: inline-block;
+  vertical-align: -0.125em;
+  font: normal 1em/1 Icons;
+}
+.bi-arrow-right::before { content: "\f138"; }
+.bi-arrow-right-short::before { content: "\f135"; }
+.bi-arrow-up-right::before { content: "\f144"; }
+.bi-behance::before { content: "\f65c"; }
+.bi-brightness-high::before { content: "\f1d2"; }
+.bi-chevron-left::before { content: "\f284"; }
+.bi-chevron-right::before { content: "\f285"; }
+.bi-circle-half::before { content: "\f288"; }
+.bi-download::before { content: "\f30a"; }
+.bi-dribbble::before { content: "\f65f"; }
+.bi-envelope-fill::before { content: "\f32c"; }
+.bi-geo-alt-fill::before { content: "\f3e7"; }
+.bi-lightbulb-fill::before { content: "\f468"; }
+.bi-send::before { content: "\f6c0"; }
+.bi-telegram::before { content: "\f5b3"; }
+.bi-telephone-fill::before { content: "\f5b4"; }

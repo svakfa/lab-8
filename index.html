@@ -3,200 +3,324 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="images/icon.svg">
   <title>Илья Ветров — дизайнер</title>
   <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/bootstrap.bundle.min.js" defer></script>
 </head>
 <body id="top">
-  <header class="navbar navbar-expand-lg py-3">
-    <div class="container">
-      <a class="navbar-brand fw-bold" href="#top">Ветров<span>.</span></a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
-              aria-controls="menu" aria-expanded="false" aria-label="Меню">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <nav class="collapse navbar-collapse" id="menu">
-        <div class="navbar-nav ms-auto gap-lg-3">
-          <a class="nav-link" href="#projects">Проекты</a>
-          <a class="nav-link" href="#about">Обо мне</a>
-          <a class="nav-link" href="#reviews">Отзывы</a>
-          <a class="btn btn-primary" href="#contact">Написать мне</a>
-        </div>
-      </nav>
-    </div>
-  </header>
-  <main class="container">
-    <section class="hero row g-0 align-items-center">
-      <div class="col-md-4">
-        <img src="images/ilya.jpg" alt="Портрет Ильи Ветрова" class="w-100 object-fit-cover">
+  <header class="navbar navbar-expand-lg container">
+    <a class="navbar-brand fw-bold" href="#top"><b>В</b>Ветров<span>Про</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+            aria-controls="menu" aria-expanded="false" aria-label="Меню"><span class="navbar-toggler-icon"></span></button>
+    <nav class="collapse navbar-collapse" id="menu">
+      <div class="navbar-nav me-auto gap-lg-3 ms-lg-4">
+        <a class="nav-link" href="#top">Главная</a>
+        <a class="nav-link" href="#about">Обо мне</a>
+        <a class="nav-link" href="#projects">Проекты</a>
+        <a class="nav-link" href="#skills">Навыки</a>
+        <a class="nav-link" href="#reviews">Отзывы</a>
+        <a class="nav-link" href="#contact">Контакты</a>
       </div>
-      <div class="col-md-8 p-4 p-lg-5">
-        <p class="specialty">Графический и веб-дизайнер</p>
-        <h1 class="display-2 fw-bold">Илья Ветров</h1>
-        <p class="lead">Помогаю местным проектам найти свой стиль. Рисую логотипы, собираю сайты и проектирую интерфейсы.</p>
-        <a class="btn btn-primary" href="#contact">Обсудить проект ↗</a>
+      <div class="d-flex gap-2 align-items-center">
+        <label class="icon" title="Высокая контрастность"><input class="visually-hidden" type="checkbox" id="contrast" aria-label="Высокая контрастность"><i class="bi bi-brightness-high"></i></label>
+        <label class="icon" title="Крупный шрифт"><input class="visually-hidden" type="checkbox" id="large" aria-label="Крупный шрифт"><i class="bi bi-circle-half"></i></label>
+        <a class="btn btn-primary ms-2" href="#contact">Связаться со мной</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero row g-0">
+      <div class="intro col-md-6">
+        <span class="badge rounded-pill">Привет! Я</span>
+        <h1>Илья Ветров</h1>
+        <p class="specialty">UI/UX дизайнер</p>
+        <p>Создаю удобные сайты и интерфейсы для городских проектов. Помогаю людям найти нужную экскурсию, выбрать кофе и записаться на выставку.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a class="btn btn-primary" href="#projects">Посмотреть работы <i class="bi bi-arrow-right-short"></i></a>
+          <a class="btn btn-outline-primary" href="#contact">Связаться со мной</a>
+        </div>
+        <div class="stats d-flex mt-3">
+          <div><b>6+</b>лет опыта</div><div><b>38+</b>реализованных проектов</div><div><b>14+</b>довольных клиентов</div>
+        </div>
+      </div>
+      <div class="portrait col-md-6">
+        <img src="images/portrait.jpg" alt="Илья Ветров за рабочим столом">
+        <span>Идеи<br>Интерфейсы<br>Результаты</span>
+        <div class="shadow-sm"><i class="bi bi-lightbulb-fill"></i>Дизайн, который<br>работает</div>
       </div>
     </section>
-    <div class="stats d-flex flex-wrap justify-content-around gap-3 py-3">
-      <span><b>6 лет</b> в дизайне</span>
-      <span><b>38</b> проектов</span>
-      <span><b>14</b> клиентов</span>
-    </div>
+
     <section id="projects">
-      <h2>Избранные проекты</h2>
-      <div class="d-flex flex-wrap gap-2 mb-4" role="group" aria-label="Категории проектов">
+      <h2>Мои проекты</h2>
+      <div class="filters d-flex flex-wrap align-items-center mb-3 gap-2" role="group" aria-label="Категории проектов">
         <input type="radio" class="btn-check" name="category" id="all" checked>
-        <label class="btn btn-outline-primary rounded-1" for="all">Все</label>
-        <input type="radio" class="btn-check" name="category" id="brand">
-        <label class="btn btn-outline-primary rounded-1" for="brand">Брендинг</label>
+        <label class="btn" for="all">Все</label>
         <input type="radio" class="btn-check" name="category" id="web">
-        <label class="btn btn-outline-primary rounded-1" for="web">Web</label>
+        <label class="btn" for="web">Веб-дизайн</label>
         <input type="radio" class="btn-check" name="category" id="ui">
-        <label class="btn btn-outline-primary rounded-1" for="ui">Интерфейсы</label>
+        <label class="btn" for="ui">Интерфейсы</label>
+        <input type="radio" class="btn-check" name="category" id="brand">
+        <label class="btn" for="brand">Брендинг</label>
         <input type="radio" class="btn-check" name="category" id="print">
-        <label class="btn btn-outline-primary rounded-1" for="print">Графика</label>
+        <label class="btn" for="print">Графика</label>
+        <label class="more ms-auto" for="all">Смотреть все проекты <i class="bi bi-arrow-right"></i></label>
       </div>
       <div class="row g-3">
-        <article class="col-12 col-md-6 col-lg-6 brand">
-          <div class="card h-100 border-0 shadow-sm flex-sm-row">
-            <img class="card-img-top" src="images/coffee.jpg" alt="Кофейня с ручной кофемолкой и воронкой">
+        <article class="col-12 col-sm-6 col-lg-3 web">
+          <div class="card h-100">
+            <img class="card-img-top" src="images/design.jpg" alt="Сайт экскурсий «Маршрут»">
             <div class="card-body">
-              <span class="badge text-bg-light">Брендинг</span>
-              <h3 class="h5 mt-2">Север</h3>
-              <p>Фирменный стиль кофейни</p>
-              <button class="btn btn-link p-0 stretched-link" data-bs-toggle="modal"
-                      data-bs-target="#case-brand">О проекте →</button>
+              <h3>Сайт экскурсий «Маршрут»</h3>
+              <span class="badge">Веб-дизайн</span>
+              <button class="icon stretched-link" aria-label="Открыть проект «Маршрут»" data-bs-toggle="modal" data-bs-target="#case-web">
+                <i class="bi bi-arrow-up-right"></i>
+              </button>
             </div>
           </div>
         </article>
-        <article class="col-12 col-md-6 col-lg-6 web">
-          <div class="card h-100 border-0 shadow-sm flex-sm-row">
-            <img class="card-img-top" src="images/design.jpg" alt="Страница сайта и мобильный макет">
+        <article class="col-12 col-sm-6 col-lg-3 print">
+          <div class="card h-100">
+            <img class="card-img-top" src="images/book.jpg" alt="Каталог выставки «Лист»">
             <div class="card-body">
-              <span class="badge text-bg-light">Web</span>
-              <h3 class="h5 mt-2">Маршрут</h3>
-              <p>Сайт авторских экскурсий</p>
-              <button class="btn btn-link p-0 stretched-link" data-bs-toggle="modal"
-                      data-bs-target="#case-web">О проекте →</button>
+              <h3>Каталог выставки «Лист»</h3>
+              <span class="badge">Графика</span>
+              <button class="icon stretched-link" aria-label="Открыть проект «Лист»" data-bs-toggle="modal" data-bs-target="#case-print">
+                <i class="bi bi-arrow-up-right"></i>
+              </button>
             </div>
           </div>
         </article>
-        <article class="col-12 col-md-6 col-lg-6 ui">
-          <div class="card h-100 border-0 shadow-sm flex-sm-row">
-            <img class="card-img-top" src="images/app.jpg" alt="Панель с графиками и показателями">
+        <article class="col-12 col-sm-6 col-lg-3 ui">
+          <div class="card h-100">
+            <img class="card-img-top" src="images/app.jpg" alt="Панель аналитики «Пульс»">
             <div class="card-body">
-              <span class="badge text-bg-light">Интерфейсы</span>
-              <h3 class="h5 mt-2">Пульс</h3>
-              <p>Панель аналитики продаж</p>
-              <button class="btn btn-link p-0 stretched-link" data-bs-toggle="modal"
-                      data-bs-target="#case-ui">О проекте →</button>
+              <h3>Панель аналитики «Пульс»</h3>
+              <span class="badge">Интерфейсы</span>
+              <button class="icon stretched-link" aria-label="Открыть проект «Пульс»" data-bs-toggle="modal" data-bs-target="#case-ui">
+                <i class="bi bi-arrow-up-right"></i>
+              </button>
             </div>
           </div>
         </article>
-        <article class="col-12 col-md-6 col-lg-6 print">
-          <div class="card h-100 border-0 shadow-sm flex-sm-row">
-            <img class="card-img-top" src="images/book.jpg" alt="Разворот печатного издания">
+        <article class="col-12 col-sm-6 col-lg-3 brand">
+          <div class="card h-100">
+            <img class="card-img-top" src="images/coffee.jpg" alt="Фирменный стиль «Север»">
             <div class="card-body">
-              <span class="badge text-bg-light">Графика</span>
-              <h3 class="h5 mt-2">Лист</h3>
-              <p>Каталог выставки иллюстрации</p>
-              <button class="btn btn-link p-0 stretched-link" data-bs-toggle="modal"
-                      data-bs-target="#case-print">О проекте →</button>
+              <h3>Фирменный стиль «Север»</h3>
+              <span class="badge">Брендинг</span>
+              <button class="icon stretched-link" aria-label="Открыть проект «Север»" data-bs-toggle="modal" data-bs-target="#case-brand">
+                <i class="bi bi-arrow-up-right"></i>
+              </button>
             </div>
           </div>
         </article>
       </div>
     </section>
-    <section class="row g-4" id="about">
-      <div class="col-lg-7">
+
+    <div class="row gx-4">
+      <section class="col-lg-7" id="about">
         <h2>Обо мне</h2>
-        <div class="row g-3">
-          <div class="col-md-5">
-            <img class="img-fluid rounded-3" src="images/designer.jpg" alt="Рабочий стол с ноутбуком и макетами">
-          </div>
-          <div class="col-md-7">
-            <p>Живу в Йошкар-Оле. Начинал с афиш для выставок, сейчас работаю с городскими кафе, музеями и экскурсоводами. Сам готовлю макеты для печати и передаю разработчикам дизайн сайтов.</p>
-            <span class="badge text-bg-dark">Figma</span>
-            <span class="badge text-bg-dark">Illustrator</span>
-            <span class="badge text-bg-dark">InDesign</span>
+        <div class="d-flex gap-3">
+          <img class="img-fluid rounded-3" src="images/designer.jpg" alt="Рабочий стол с ноутбуком и макетами">
+          <div>
+            <p>Живу в Йошкар-Оле. Начинал с афиш для выставок, сейчас работаю с кафе, музеями и экскурсоводами. Сам готовлю макеты для печати и передаю разработчикам дизайн сайтов.</p>
+            <a class="btn btn-primary" href="resume.txt" download>Скачать резюме <i class="bi bi-download"></i></a>
           </div>
         </div>
-      </div>
-      <div class="col-lg-5">
-        <h2>Навыки</h2>
-        <p class="mb-1">Дизайн интерфейсов — 95%</p>
-        <div class="progress mb-3" role="progressbar" aria-label="Дизайн интерфейсов" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
-          <div class="progress-bar" style="width: 95%"></div>
+      </section>
+      <section class="col-lg-5" id="skills">
+        <h2>Мои навыки</h2>
+        <div class="card">
+          <div class="d-flex justify-content-between"><span>Figma</span>90%</div>
+          <div class="progress" role="progressbar" aria-label="Figma" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" style="width: 90%"></div>
+          </div>
+          <div class="d-flex justify-content-between"><span>Adobe Photoshop</span>80%</div>
+          <div class="progress" role="progressbar" aria-label="Adobe Photoshop" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" style="width: 80%"></div>
+          </div>
+          <div class="d-flex justify-content-between"><span>Adobe Illustrator</span>75%</div>
+          <div class="progress" role="progressbar" aria-label="Adobe Illustrator" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" style="width: 75%"></div>
+          </div>
+          <div class="d-flex justify-content-between"><span>UI/UX Design</span>95%</div>
+          <div class="progress" role="progressbar" aria-label="UI/UX Design" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" style="width: 95%"></div>
+          </div>
         </div>
-        <p class="mb-1">Брендинг — 90%</p>
-        <div class="progress mb-3" role="progressbar" aria-label="Брендинг" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
-          <div class="progress-bar" style="width: 90%"></div>
-        </div>
-        <p class="mb-1">Вёрстка изданий — 80%</p>
-        <div class="progress mb-3" role="progressbar" aria-label="Вёрстка изданий" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
-          <div class="progress-bar" style="width: 80%"></div>
-        </div>
-      </div>
-    </section>
+      </section>
+    </div>
+
     <section id="reviews">
-      <h2>Отзывы клиентов</h2>
-      <div class="carousel carousel-dark slide rounded-4" id="quotes">
-        <div class="carousel-inner text-center">
-          <figure class="carousel-item active">
-            <blockquote>«С новой упаковкой даже в час пик быстро находим нужный сорт кофе».</blockquote>
-            <figcaption>Марина Крылова, кофейня «Север»</figcaption>
-          </figure>
-          <figure class="carousel-item">
-            <blockquote>«Теперь туристы сразу видят точку сбора и реже звонят перед прогулкой».</blockquote>
-            <figcaption>Павел Орлов, гид проекта «Маршрут»</figcaption>
-          </figure>
+      <div class="d-flex justify-content-between">
+        <h2>Отзывы клиентов</h2>
+        <button class="more" data-bs-toggle="collapse" data-bs-target="#more-reviews" aria-controls="more-reviews" aria-expanded="false">Все отзывы <i class="bi bi-arrow-right"></i></button>
+      </div>
+      <div class="carousel carousel-dark slide" id="quotes">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="row g-3">
+              <div class="col-md-4">
+                <figure class="card h-100 flex-row gap-3">
+                  <img class="rounded-circle" src="images/marina.jpg" alt="Марина Крылова">
+                  <figcaption>
+                    <span class="stars" aria-label="5 из 5">★★★★★</span>
+                    <blockquote>«С новой упаковкой даже в час пик быстро находим нужный сорт кофе.»</blockquote>
+                    <b>Марина Крылова</b><small>Владелица кофейни «Север»</small>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="col-md-4">
+                <figure class="card h-100 flex-row gap-3">
+                  <img class="rounded-circle" src="images/pavel.jpg" alt="Павел Орлов">
+                  <figcaption>
+                    <span class="stars" aria-label="5 из 5">★★★★★</span>
+                    <blockquote>«Теперь туристы сразу видят точку сбора и реже звонят перед прогулкой.»</blockquote>
+                    <b>Павел Орлов</b><small>Гид проекта «Маршрут»</small>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="col-md-4">
+                <figure class="card h-100 flex-row gap-3">
+                  <img class="rounded-circle" src="images/olga.jpg" alt="Ольга Грачева">
+                  <figcaption>
+                    <span class="stars" aria-label="5 из 5">★★★★★</span>
+                    <blockquote>«Илья продумал каждый разворот. Иллюстрации и подписи легко читать.»</blockquote>
+                    <b>Ольга Грачева</b><small>Куратор выставки «Лист»</small>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="row g-3">
+              <div class="col-md-4">
+                <figure class="card h-100 flex-row gap-3">
+                  <img class="rounded-circle" src="images/pavel.jpg" alt="Павел Орлов">
+                  <figcaption>
+                    <span class="stars" aria-label="5 из 5">★★★★★</span>
+                    <blockquote>«Теперь туристы сразу видят точку сбора и реже звонят перед прогулкой.»</blockquote>
+                    <b>Павел Орлов</b><small>Гид проекта «Маршрут»</small>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="col-md-4">
+                <figure class="card h-100 flex-row gap-3">
+                  <img class="rounded-circle" src="images/olga.jpg" alt="Ольга Грачева">
+                  <figcaption>
+                    <span class="stars" aria-label="5 из 5">★★★★★</span>
+                    <blockquote>«Илья продумал каждый разворот. Иллюстрации и подписи легко читать.»</blockquote>
+                    <b>Ольга Грачева</b><small>Куратор выставки «Лист»</small>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="col-md-4">
+                <figure class="card h-100 flex-row gap-3">
+                  <img class="rounded-circle" src="images/marina.jpg" alt="Марина Крылова">
+                  <figcaption>
+                    <span class="stars" aria-label="5 из 5">★★★★★</span>
+                    <blockquote>«С новой упаковкой даже в час пик быстро находим нужный сорт кофе.»</blockquote>
+                    <b>Марина Крылова</b><small>Владелица кофейни «Север»</small>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="row g-3">
+              <div class="col-md-4">
+                <figure class="card h-100 flex-row gap-3">
+                  <img class="rounded-circle" src="images/olga.jpg" alt="Ольга Грачева">
+                  <figcaption>
+                    <span class="stars" aria-label="5 из 5">★★★★★</span>
+                    <blockquote>«Илья продумал каждый разворот. Иллюстрации и подписи легко читать.»</blockquote>
+                    <b>Ольга Грачева</b><small>Куратор выставки «Лист»</small>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="col-md-4">
+                <figure class="card h-100 flex-row gap-3">
+                  <img class="rounded-circle" src="images/marina.jpg" alt="Марина Крылова">
+                  <figcaption>
+                    <span class="stars" aria-label="5 из 5">★★★★★</span>
+                    <blockquote>«С новой упаковкой даже в час пик быстро находим нужный сорт кофе.»</blockquote>
+                    <b>Марина Крылова</b><small>Владелица кофейни «Север»</small>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="col-md-4">
+                <figure class="card h-100 flex-row gap-3">
+                  <img class="rounded-circle" src="images/pavel.jpg" alt="Павел Орлов">
+                  <figcaption>
+                    <span class="stars" aria-label="5 из 5">★★★★★</span>
+                    <blockquote>«Теперь туристы сразу видят точку сбора и реже звонят перед прогулкой.»</blockquote>
+                    <b>Павел Орлов</b><small>Гид проекта «Маршрут»</small>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
         </div>
-        <button class="carousel-control-prev" data-bs-target="#quotes" data-bs-slide="prev" aria-label="Предыдущий отзыв">
-          <span class="carousel-control-prev-icon"></span>
-        </button>
-        <button class="carousel-control-next" data-bs-target="#quotes" data-bs-slide="next" aria-label="Следующий отзыв">
-          <span class="carousel-control-next-icon"></span>
-        </button>
+        <button class="carousel-control-prev" data-bs-target="#quotes" data-bs-slide="prev" aria-label="Назад"><i class="bi bi-chevron-left"></i></button>
+        <button class="carousel-control-next" data-bs-target="#quotes" data-bs-slide="next" aria-label="Вперёд"><i class="bi bi-chevron-right"></i></button>
+        <div class="carousel-indicators">
+          <button data-bs-target="#quotes" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Отзыв 1"></button>
+          <button data-bs-target="#quotes" data-bs-slide-to="1" aria-label="Отзыв 2"></button>
+          <button data-bs-target="#quotes" data-bs-slide-to="2" aria-label="Отзыв 3"></button>
+        </div>
+      </div>
+      <div class="collapse" id="more-reviews">
+        <p class="card p-3">«В панели сразу видно, как изменились продажи за неделю. На разбор цифр теперь хватает одной встречи в понедельник». — Никита Савин, проект «Пульс»</p>
       </div>
     </section>
-    <section id="contact" class="row g-4">
+
+    <section id="contact" class="row gx-4">
       <div class="col-md-4">
-        <h2>Написать мне</h2>
-        <a href="mailto:ilya@vetrov.example">ilya@vetrov.example</a>
-        <p>Йошкар-Ола, Россия</p>
+        <h2>Свяжитесь со мной</h2>
+        <address>
+          <a href="mailto:ilya@vetrov.example"><i class="bi bi-envelope-fill"></i>ilya@vetrov.example</a>
+          <a href="tel:+78362000000"><i class="bi bi-telephone-fill"></i>+7 (8362) 00-00-00</a>
+          <div><i class="bi bi-geo-alt-fill"></i>Йошкар-Ола, Россия</div>
+        </address>
+        <div class="social d-flex gap-3">
+            <a href="https://vk.com/" aria-label="ВКонтакте">VK</a>
+            <a href="https://t.me/" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
+            <a href="https://dribbble.com/" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a>
+            <a href="https://www.behance.net/" aria-label="Behance"><i class="bi bi-behance"></i></a>
+          </div>
       </div>
-      <form class="col-md-8" action="mailto:ilya@vetrov.example" method="post" enctype="text/plain">
-        <div class="row g-3">
-          <div class="col-md-6">
-            <label for="name" class="form-label">Имя</label>
-            <input id="name" name="name" class="form-control" required>
+      <div class="col-md-8">
+        <form class="card p-3" action="mailto:ilya@vetrov.example" method="post" enctype="text/plain">
+          <div class="row g-2">
+            <div class="col-sm-6"><input name="name" class="form-control" placeholder="Ваше имя" aria-label="Ваше имя" required></div>
+            <div class="col-sm-6"><input name="email" type="email" class="form-control" placeholder="Email" aria-label="Email" required></div>
+            <div class="col-12"><textarea name="message" rows="2" class="form-control" placeholder="Ваше сообщение" aria-label="Ваше сообщение" required></textarea></div>
+            <div class="col-sm-6">
+              <select name="subject" class="form-select" aria-label="Тема обращения" required>
+                <option value="">Тема обращения</option>
+                <option>Веб-дизайн</option><option>Интерфейсы</option><option>Брендинг</option><option>Графика</option>
+              </select>
+            </div>
+            <div class="col-sm-6 text-end"><button class="btn btn-primary"><i class="bi bi-send"></i> Отправить сообщение</button></div>
           </div>
-          <div class="col-md-6">
-            <label for="email" class="form-label">Почта</label>
-            <input id="email" name="email" type="email" class="form-control" required>
-          </div>
-          <div class="col-12">
-            <label for="subject" class="form-label">Тема обращения</label>
-            <select id="subject" name="subject" class="form-select" required>
-              <option value="">Выберите тему</option>
-              <option>Брендинг</option><option>Web</option><option>Интерфейсы</option><option>Графика</option>
-            </select>
-          </div>
-          <div class="col-12">
-            <label for="message" class="form-label">Задача</label>
-            <textarea id="message" name="message" class="form-control" rows="3" required></textarea>
-          </div>
-        </div>
-        <button class="btn btn-primary mt-3">Открыть в почте →</button>
-      </form>
+        </form>
+      </div>
     </section>
   </main>
-  <footer class="bg-dark text-white py-4">
-    <div class="container d-flex justify-content-between flex-wrap">
-      <span>© 2026 Илья Ветров</span>
-      <a href="#top" class="text-white">Наверх ↑</a>
-    </div>
+
+  <footer class="container d-flex justify-content-between align-items-center flex-wrap gap-3 text-white">
+    <div><a class="navbar-brand fw-bold" href="#top"><b>В</b>Ветров<span>Про</span></a><small>© 2026 Илья Ветров. Все права защищены.</small></div>
+    <nav class="d-flex flex-wrap gap-4"><a href="#top">Главная</a><a href="#projects">Проекты</a><a href="#about">Обо мне</a><a href="#contact">Контакты</a></nav>
+    <div class="social d-flex gap-3">
+            <a href="https://vk.com/" aria-label="ВКонтакте">VK</a>
+            <a href="https://t.me/" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
+            <a href="https://dribbble.com/" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a>
+            <a href="https://www.behance.net/" aria-label="Behance"><i class="bi bi-behance"></i></a>
+          </div>
   </footer>
   <div class="modal fade" id="case-brand" tabindex="-1" aria-labelledby="title-brand" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
